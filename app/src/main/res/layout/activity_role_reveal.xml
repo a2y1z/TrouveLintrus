@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+ Projet : Trouve l'intrus
+ Fichier : activity_role_reveal.xml
+ Description : Interface graphique de la révélation des notions
+ Responsable(s) :
+ - EL MERRAJI Sara
+-->
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RoleRevealActivity">
+
+</androidx.constraintlayout.widget.ConstraintLayout>

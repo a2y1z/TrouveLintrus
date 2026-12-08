@@ -1,3 +1,11 @@
+/*
+ * Projet : Trouve l'intrus
+ * Fichier : MainActivity.java
+ * Description : Menu principal (choix du mode de jeu, accès aux paquets et aux statistiques)
+ * Responsable(s) :
+ * - ELOUAZZANI Aya
+ */
+
 package com.example.trouvelintrus;
 
 import android.os.Bundle;
