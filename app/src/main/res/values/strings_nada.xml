@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : Trouve l'intrus
+ Fichier : strings_nada.xml
+ Description : Textes des écrans paquets et détail d'un paquet
+ Responsable(s) :
+ - ABOULHASSANE Nada
+-->
+<resources>
+    <string name="decks_title">Paquets de notions</string>
+    <string name="decks_add">Ajouter un paquet</string>
+    <string name="decks_hint">Appui long sur un paquet pour le renommer ou le supprimer</string>
+    <string name="deck_name_hint">Nom de la matière</string>
+    <string name="deck_add_title">Nouveau paquet</string>
+    <string name="deck_rename_title">Renommer le paquet</string>
+    <string name="deck_empty_name">Le nom est obligatoire</string>
+    <string name="popup_rename">Renommer</string>
+    <string name="popup_delete">Supprimer</string>
+    <string name="deck_delete_title">Supprimer ?</string>
+    <string name="deck_delete_msg">Supprimer « %1$s » et toutes ses paires ?</string>
+    <string name="detail_title">Paquet : %1$s</string>
+    <string name="detail_select">Touchez une paire pour voir le détail</string>
+    <string name="detail_info">Notion A : %1$s\nNotion B : %2$s\nÀ retenir : %3$s</string>
+    <string name="detail_add">Ajouter une paire</string>
+    <string name="detail_back">Retour aux paquets</string>
+    <string name="pair_hint_a">Notion A</string>
+    <string name="pair_hint_b">Notion B</string>
+    <string name="pair_hint_note">Différence à retenir</string>
+    <string name="pair_add_title">Nouvelle paire</string>
+    <string name="pair_delete_msg">Supprimer cette paire ?</string>
+    <string name="pair_incomplete">Remplis les trois champs</string>
+</resources>
