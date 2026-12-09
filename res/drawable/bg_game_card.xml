@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : Trouve l'intrus
+ Fichier : bg_game_card.xml
+ Description : Forme arrondie de la carte cachée (notion secrète)
+ Responsable(s) :
+ - EL MERRAJI Sara
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/game_primary" />
+    <corners android:radius="20dp" />
+</shape>
