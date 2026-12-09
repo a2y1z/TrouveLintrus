@@ -1,7 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : Trouve l'intrus
+ Fichier : themes.xml (night)
+ Description : Thème en mode sombre : on garde le même thème clair pour que l'app reste identique
+ Responsable(s) :
+ - ELOUAZZANI Aya
+-->
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.TrouveLintrus" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    <style name="Base.Theme.TrouveLintrus" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="android:colorBackground">@color/background</item>
     </style>
 </resources>

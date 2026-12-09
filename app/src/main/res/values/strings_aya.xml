@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : Trouve l'intrus
+ Fichier : strings_aya.xml
+ Description : Textes des écrans connexion, menu principal et statistiques
+ Responsable(s) :
+ - ELOUAZZANI Aya
+-->
+<resources>
+    <!-- Connexion -->
+    <string name="login_title">Trouve l\'intrus</string>
+    <string name="login_subtitle">Révise tes cours en démasquant l\'intrus</string>
+    <string name="login_logo_desc">Logo de l\'application</string>
+    <string name="login_hint_pseudo">Pseudo</string>
+    <string name="login_hint_password">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="login_guest_button">Continuer en invité</string>
+    <string name="login_guest_name">Invité</string>
+    <string name="login_error_pseudo">Entre ton pseudo</string>
+    <string name="login_error_password">Entre ton mot de passe</string>
+    <string name="login_error_invalid">Pseudo ou mot de passe incorrect</string>
+
+    <!-- Menu principal -->
+    <string name="main_title">Trouve l\'intrus</string>
+    <string name="main_welcome">Bonjour %1$s !</string>
+    <string name="main_subtitle">Prêt à démasquer l\'intrus ?</string>
+    <string name="main_play_local">Jouer sur un téléphone</string>
+    <string name="main_multiplayer">Partie multijoueur</string>
+    <string name="main_decks">Paquets de notions</string>
+    <string name="main_stats">Statistiques</string>
+    <string name="main_menu_about">À propos</string>
+    <string name="main_menu_logout">Déconnexion</string>
+    <string name="main_about_title">À propos</string>
+    <string name="main_about_message">Trouve l\'intrus : application de révision en groupe.\nEMSI Marrakech, G3 Groupe 8.\nAya, Nada, Sara et Fatima.</string>
+    <string name="main_ok">OK</string>
+    <string name="main_logout_title">Déconnexion</string>
+    <string name="main_logout_message">Veux-tu vraiment te déconnecter ?</string>
+    <string name="main_logout_yes">Oui</string>
+    <string name="main_logout_no">Annuler</string>
+
+    <!-- Statistiques -->
+    <string name="stats_title">Statistiques</string>
+    <string name="stats_sort_label">Trier par :</string>
+    <string name="stats_detail_hint">Touche un joueur pour voir ses statistiques.</string>
+    <string name="stats_detail">%1$s : %2$d parties, %3$d victoires (%4$d %% de réussite)</string>
+    <string name="stats_item">%1$s – %2$d victoires</string>
+    <string-array name="stats_sort_options">
+        <item>Victoires</item>
+        <item>Nom</item>
+    </string-array>
+</resources>
